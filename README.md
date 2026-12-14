@@ -1,0 +1,3 @@
+# Missing Data Interpolation
+
+This project demonstrates how a feed-forward neural network can estimate missing values in a tabular dataset. It uses the UCI Red Wine Quality dataset, standardizes the features, hides a small set of `residual sugar` values, and trains a PyTorch model on the remaining rows to predict those missing values. The notebook also tracks training loss and visualizes the interpolation results.
